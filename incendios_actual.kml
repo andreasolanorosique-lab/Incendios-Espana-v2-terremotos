@@ -66,5 +66,579 @@
         <color>5500ffff</color>
       </PolyStyle>
     </Style>
+    <Placemark>
+      <styleUrl>#area_amarilla</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-0.24885,39.66605898240888,0 -0.2485456936625488,39.66603848793787,0 -0.24825063404709255,39.66597762727483,0 -0.2479737868549774,39.665878249743365,0 -0.24772356429260453,39.66574337503753,0 -0.2475075694292346,39.6655771014509,0 -0.24733236515946605,39.66538448132859,0 -0.24720327479301069,39.66517136752943,0 -0.2471242203307439,39.664944235566395,0 -0.24709760333826017,39.66470998683239,0 -0.24712423203151582,39.6644757388925,0 -0.2472032967832688,39.664248609215996,0 -0.24733239478686064,39.66403549892,0 -0.24750760312026468,39.66384288309496,0 -0.24772359798363455,39.663676614081396,0 -0.24797381648237204,39.66354174367283,0 -0.24825065603735066,39.663442369644535,0 -0.24854570536332074,39.66338151126802,0 -0.24885,39.66336101759112,0 -0.24915429463667926,39.66338151126802,0 -0.24944934396264934,39.663442369644535,0 -0.24972618351762796,39.66354174367283,0 -0.24997640201636545,39.663676614081396,0 -0.2501923968797353,39.66384288309496,0 -0.25036760521313933,39.66403549892,0 -0.2504967032167312,39.664248609215996,0 -0.2505757679684842,39.6644757388925,0 -0.25060239666173983,39.66470998683239,0 -0.2505757796692561,39.664944235566395,0 -0.2504967252069893,39.66517136752943,0 -0.2503676348405339,39.66538448132859,0 -0.2501924305707654,39.6655771014509,0 -0.24997643570739547,39.66574337503753,0 -0.24972621314502258,39.665878249743365,0 -0.24944936595290745,39.66597762727483,0 -0.2491543063374512,39.66603848793787,0 -0.24885,39.66605898240888,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#pink</styleUrl>
+      <name />
+      <description>
+    &lt;![CDATA[
+    &lt;h2&gt;🔥 Incendio activo&lt;/h2&gt;
+
+    &lt;table border="0" cellpadding="4"&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Focos agrupados&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;FRP máximo&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;0.8 MW&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Confianza&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Baja&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Fecha&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2026-12-20&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Hora&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;141 UTC&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Satélite&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;N21&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Instrumento&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;VIIRS&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Población más cercana&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Canet d'En Berenguer&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Distancia&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2.8 km&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Latitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;39.664710&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Longitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;-0.248850&lt;/td&gt;
+        &lt;/tr&gt;
+
+    &lt;/table&gt;
+
+    ]]&gt;
+    </description>
+      <Point>
+        <coordinates>-0.24885,39.66471,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#area_amarilla</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-0.00449,39.95266898240889,0 -0.004184422316532643,39.95264848793383,0 -0.003888129991890749,39.95258762725909,0 -0.003610126189370671,39.95248824970971,0 -0.003358858263372045,39.95235337498191,0 -0.0031419610486481757,39.95218710137191,0 -0.002966024857286254,39.951994481227636,0 -0.002836395235416652,39.95178136741057,0 -0.0027570105639404432,39.95155423543584,0 -0.0027302824349865903,39.95131998669779,0 -0.0027570224337121066,39.951085738761954,0 -0.002836417543290339,39.95085860909714,0 -0.0029660549126031724,39.95064549881905,0 -0.003141995226293541,39.95045288301598,0 -0.0033588924410174175,39.95028661402579,0 -0.0036101562446876102,39.950151743639196,0 -0.0038881522997644582,39.95005236962879,0 -0.004184434186304322,39.94999151126397,0 -0.00449,39.94997101759113,0 -0.004795565813695679,39.94999151126397,0 -0.0050918477002355415,39.95005236962879,0 -0.00536984375531239,39.950151743639196,0 -0.005621107558982583,39.95028661402579,0 -0.005838004773706459,39.95045288301598,0 -0.006013945087396827,39.95064549881905,0 -0.006143582456709661,39.95085860909714,0 -0.0062229775662878935,39.951085738761954,0 -0.00624971756501341,39.95131998669779,0 -0.006222989436059557,39.95155423543584,0 -0.006143604764583348,39.95178136741057,0 -0.006013975142713747,39.951994481227636,0 -0.005838038951351824,39.95218710137191,0 -0.005621141736627955,39.95235337498191,0 -0.00536987381062933,39.95248824970971,0 -0.005091870008109251,39.95258762725909,0 -0.004795577683467357,39.95264848793383,0 -0.004490000000000001,39.95266898240889,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#pink</styleUrl>
+      <name />
+      <description>
+    &lt;![CDATA[
+    &lt;h2&gt;🔥 Incendio activo&lt;/h2&gt;
+
+    &lt;table border="0" cellpadding="4"&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Focos agrupados&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;FRP máximo&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;0.8 MW&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Confianza&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Baja&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Fecha&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2026-12-20&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Hora&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;141 UTC&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Satélite&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;N21&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Instrumento&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;VIIRS&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Población más cercana&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Castelló de la Plana/Castellón de la Plana&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Distancia&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;4.8 km&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Latitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;39.951320&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Longitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;-0.004490&lt;/td&gt;
+        &lt;/tr&gt;
+
+    &lt;/table&gt;
+
+    ]]&gt;
+    </description>
+      <Point>
+        <coordinates>-0.00449,39.95132,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#area_amarilla</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>0.54389,40.576968982408886,0 0.5441984109786775,40.57694848792487,0 0.5444974504932476,40.57688762722434,0 0.5447780318934534,40.57678824963543,0 0.545031629494772,40.576653374859134,0 0.5452505376705272,40.57648710119752,0 0.5454281050065997,40.57629448100476,0 0.5455589364012715,40.576081367148156,0 0.5456390569695061,40.57585423514764,0 0.5456660327743089,40.575619986400625,0 0.545639044722057,40.575385738473756,0 0.5455589133835964,40.57515860883474,0 0.54542807399497,40.574945498596186,0 0.5452505024054031,40.57475288284161,0 0.5450315942296478,40.57458661390301,0 0.5447780008818236,40.5744517435649,0 0.5444974274755725,40.57435236959403,0 0.5441983987312283,40.57429151125501,0 0.54389,40.57427101759113,0 0.5435816012687716,40.57429151125501,0 0.5432825725244276,40.57435236959403,0 0.5430019991181764,40.5744517435649,0 0.5427484057703522,40.57458661390301,0 0.542529497594597,40.57475288284161,0 0.5423519260050301,40.574945498596186,0 0.5422210866164036,40.57515860883474,0 0.542140955277943,40.575385738473756,0 0.542113967225691,40.575619986400625,0 0.5421409430304939,40.57585423514764,0 0.5422210635987286,40.576081367148156,0 0.5423518949934003,40.57629448100476,0 0.5425294623294727,40.57648710119752,0 0.5427483705052281,40.576653374859134,0 0.5430019681065467,40.57678824963543,0 0.5432825495067524,40.57688762722434,0 0.5435815890213226,40.57694848792487,0 0.54389,40.576968982408886,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#pink</styleUrl>
+      <name />
+      <description>
+    &lt;![CDATA[
+    &lt;h2&gt;🔥 Incendio activo&lt;/h2&gt;
+
+    &lt;table border="0" cellpadding="4"&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Focos agrupados&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;FRP máximo&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;0.7 MW&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Confianza&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Baja&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Fecha&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2026-12-20&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Hora&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;141 UTC&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Satélite&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;N21&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Instrumento&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;VIIRS&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Población más cercana&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Alcanar&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Distancia&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;6.4 km&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Latitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;40.575620&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Longitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;0.543890&lt;/td&gt;
+        &lt;/tr&gt;
+
+    &lt;/table&gt;
+
+    ]]&gt;
+    </description>
+      <Point>
+        <coordinates>0.54389,40.57562,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#area_amarilla</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>1.9793,41.4569103560252,0 1.97977738350114,41.45687905360083,0 1.9802402605986227,41.45678609752506,0 1.9806745658210796,41.45663431247764,0 1.9810671021446058,41.4564283107632,0 1.981405942083735,41.456174352121444,0 1.9816807901584856,41.45588015346993,0 1.9818832957172767,41.45555465436761,0 1.9820073066107744,41.455207745332764,0 1.98204905601572,41.45484996727718,0 1.9820072767450072,41.45449219119502,0 1.981883239587995,41.45414528784243,0 1.981680714535709,41.45381979744584,0 1.9814058560886862,41.45352560947348,0 1.9810670161495567,41.45327166219623,0 1.9806744901983027,41.45306567116095,0 1.9802402044693406,41.45291389481924,0 1.9797773536353729,41.45282094442574,0 1.9793,41.452789643974796,0 1.9788226463646272,41.45282094442574,0 1.9783597955306598,41.45291389481924,0 1.9779255098016977,41.45306567116095,0 1.9775329838504436,41.45327166219623,0 1.9771941439113139,41.45352560947348,0 1.9769192854642914,41.45381979744584,0 1.9767167604120053,41.45414528784243,0 1.9765927232549931,41.45449219119502,0 1.9765509439842803,41.45484996727718,0 1.976592693389226,41.455207745332764,0 1.9767167042827236,41.45555465436761,0 1.9769192098415147,41.45588015346993,0 1.9771940579162652,41.456174352121444,0 1.9775328978553945,41.4564283107632,0 1.9779254341789207,41.45663431247764,0 1.9783597394013777,41.45678609752506,0 1.9788226164988603,41.45687905360083,0 1.9793,41.4569103560252,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#pink</styleUrl>
+      <name />
+      <description>
+    &lt;![CDATA[
+    &lt;h2&gt;🔥 Incendio activo&lt;/h2&gt;
+
+    &lt;table border="0" cellpadding="4"&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Focos agrupados&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;FRP máximo&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1.5 MW&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Confianza&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Baja&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Fecha&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2026-12-20&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Hora&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;141 UTC&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Satélite&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;N21&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Instrumento&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;VIIRS&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Población más cercana&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Sant Andreu de la Barca&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Distancia&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;863 m&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Latitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;41.454850&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Longitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1.979300&lt;/td&gt;
+        &lt;/tr&gt;
+
+    &lt;/table&gt;
+
+    ]]&gt;
+    </description>
+      <Point>
+        <coordinates>1.9793,41.45485,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#area_amarilla</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-1.9057800000000003,36.96592898240887,0 -1.9054868207057427,36.96590848797455,0 -1.9052025499776188,36.96584762741711,0 -1.9049358256438034,36.96574825004744,0 -1.9046947522895097,36.96561337554008,0 -1.9044866549669224,36.96544710216466,0 -1.904317856607865,36.96525448224082,0 -1.9041934859047172,36.965041368603444,0 -1.90411732149704,36.96481423674601,0 -1.9040916771958696,36.96457998804868,0 -1.9041173317287101,36.964345740072105,0 -1.9041935051339676,36.964118610289994,0 -1.9043178825153637,36.963905499832194,0 -1.904486684427843,36.96371288380869,0 -1.9046947817504298,36.96354661458392,0 -1.9049358515513022,36.9634117439769,0 -1.9052025692068688,36.9633123697868,0 -1.905486830937413,36.963251511304684,0 -1.9057800000000003,36.96323101759112,0 -1.9060731690625874,36.963251511304684,0 -1.9063574307931315,36.9633123697868,0 -1.906624148448698,36.9634117439769,0 -1.9068652182495704,36.96354661458392,0 -1.9070733155721573,36.96371288380869,0 -1.9072421174846368,36.963905499832194,0 -1.907366494866033,36.964118610289994,0 -1.9074426682712902,36.964345740072105,0 -1.9074683228041307,36.96457998804868,0 -1.9074426785029603,36.96481423674601,0 -1.9073665140952831,36.965041368603444,0 -1.9072421433921354,36.96525448224082,0 -1.907073345033078,36.96544710216466,0 -1.9068652477104908,36.96561337554008,0 -1.906624174356197,36.96574825004744,0 -1.9063574500223814,36.96584762741711,0 -1.9060731792942578,36.96590848797455,0 -1.9057800000000003,36.96592898240887,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#pink</styleUrl>
+      <name />
+      <description>
+    &lt;![CDATA[
+    &lt;h2&gt;🔥 Incendio activo&lt;/h2&gt;
+
+    &lt;table border="0" cellpadding="4"&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Focos agrupados&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;FRP máximo&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1.1 MW&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Confianza&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Baja&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Fecha&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2026-12-20&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Hora&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;143 UTC&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Satélite&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;N21&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Instrumento&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;VIIRS&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Población más cercana&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Carboneras&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Distancia&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;3.7 km&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Latitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;36.964580&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Longitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;-1.905780&lt;/td&gt;
+        &lt;/tr&gt;
+
+    &lt;/table&gt;
+
+    ]]&gt;
+    </description>
+      <Point>
+        <coordinates>-1.90578,36.96458,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#area_amarilla</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-1.90438,36.96959690967945,0 -1.9040524820223907,36.969574015885655,0 -1.9037349160889525,36.96950603016116,0 -1.9034369517865306,36.96939501833469,0 -1.9031676429857176,36.969244353623424,0 -1.902935172698219,36.969058614118026,0 -1.9027466044160548,36.968843443653064,0 -1.9026076674909342,36.96860538029384,0 -1.9025225830749506,36.9683516576541,0 -1.9024939359083737,36.968089985084674,0 -1.902522595844742,36.967828313414756,0 -1.9026076914902923,36.96757459336503,0 -1.902746636750302,36.967336533973956,0 -1.9029352094673686,36.96712136837663,0 -1.9031676797548667,36.96693563405127,0 -1.9034369841207779,36.96678497420766,0 -1.9037349400883106,36.96667396634932,0 -1.9040524947921826,36.96660598321485,0 -1.90438,36.966583090320555,0 -1.904707505207817,36.96660598321485,0 -1.9050250599116894,36.96667396634932,0 -1.905323015879222,36.96678497420766,0 -1.9055923202451333,36.96693563405127,0 -1.9058247905326313,36.96712136837663,0 -1.9060133632496978,36.967336533973956,0 -1.9061523085097076,36.96757459336503,0 -1.9062374041552579,36.967828313414756,0 -1.906266064091626,36.968089985084674,0 -1.9062374169250493,36.9683516576541,0 -1.9061523325090657,36.96860538029384,0 -1.906013395583945,36.968843443653064,0 -1.9058248273017806,36.969058614118026,0 -1.9055923570142823,36.969244353623424,0 -1.905323048213469,36.96939501833469,0 -1.9050250839110474,36.96950603016116,0 -1.904707517977609,36.969574015885655,0 -1.90438,36.96959690967945,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#pink</styleUrl>
+      <name />
+      <description>
+    &lt;![CDATA[
+    &lt;h2&gt;🔥 Incendio activo&lt;/h2&gt;
+
+    &lt;table border="0" cellpadding="4"&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Focos agrupados&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;FRP máximo&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1.2 MW&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Confianza&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Baja&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Fecha&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2026-12-20&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Hora&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;143 UTC&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Satélite&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;N21&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Instrumento&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;VIIRS&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Población más cercana&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Carboneras&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Distancia&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;3.3 km&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Latitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;36.968090&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Longitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;-1.904380&lt;/td&gt;
+        &lt;/tr&gt;
+
+    &lt;/table&gt;
+
+    ]]&gt;
+    </description>
+      <Point>
+        <coordinates>-1.90438,36.968090000000004,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#area_amarilla</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-9.07697,38.631038982408874,0 -9.076670136260828,38.63101848795226,0 -9.076379384231,38.63095762733064,0 -9.0761065787047,38.63085824986262,0 -9.075860009067028,38.63072337523462,0 -9.075647167385759,38.63055710173084,0 -9.07547452074765,38.63036448168636,0 -9.075347314759288,38.630151367950646,0 -9.07526941418301,38.62992423602902,0 -9.075243185547516,38.629689987309405,0 -9.075269425295282,38.62945573935514,0 -9.075347335643531,38.62922860963721,0 -9.075474548884914,38.629015499277756,0 -9.075647199382278,38.62882288337488,0 -9.075860041063548,38.62865661427848,0 -9.076106606841964,38.628521743792085,0 -9.076379405115244,38.62842236970033,0 -9.076670147373102,38.6283615112824,0 -9.07697,38.62834101759112,0 -9.077269852626895,38.6283615112824,0 -9.077560594884753,38.62842236970033,0 -9.077833393158032,38.628521743792085,0 -9.078079958936451,38.62865661427848,0 -9.078292800617719,38.62882288337488,0 -9.078465451115084,38.629015499277756,0 -9.078592664356465,38.62922860963721,0 -9.078670574704715,38.62945573935514,0 -9.078696814452481,38.629689987309405,0 -9.078670585816987,38.62992423602902,0 -9.07859268524071,38.630151367950646,0 -9.07846547925235,38.63036448168636,0 -9.078292832614238,38.63055710173084,0 -9.078079990932968,38.63072337523462,0 -9.077833421295297,38.63085824986262,0 -9.077560615768999,38.63095762733064,0 -9.07726986373917,38.63101848795226,0 -9.07697,38.631038982408874,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <styleUrl>#pink</styleUrl>
+      <name />
+      <description>
+    &lt;![CDATA[
+    &lt;h2&gt;🔥 Incendio activo&lt;/h2&gt;
+
+    &lt;table border="0" cellpadding="4"&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Focos agrupados&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;1&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;FRP máximo&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;0.8 MW&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Confianza&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Baja&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Fecha&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;2026-12-20&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Hora&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;321 UTC&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Satélite&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;N21&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Instrumento&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;VIIRS&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Población más cercana&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;Cheles&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Distancia&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;156.7 km&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Latitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;38.629690&lt;/td&gt;
+        &lt;/tr&gt;
+
+        &lt;tr&gt;
+            &lt;td&gt;&lt;b&gt;Longitud&lt;/b&gt;&lt;/td&gt;
+            &lt;td&gt;-9.076970&lt;/td&gt;
+        &lt;/tr&gt;
+
+    &lt;/table&gt;
+
+    ]]&gt;
+    </description>
+      <Point>
+        <coordinates>-9.07697,38.62969,0</coordinates>
+      </Point>
+    </Placemark>
   </Document>
 </kml>
